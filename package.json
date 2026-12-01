@@ -1,0 +1,1 @@
+{"description":"The funniest one-line 1-star review of Planet Earth, for make.fun.","license":"MIT","main":"main.ts","name":"one-star-reviews-of-planet-earth","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
